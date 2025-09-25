@@ -1,5 +1,16 @@
 {
   "orgName": "CLWCP Dev",
   "edition": "Developer",
-  "features": []
+  "language": "en_US",
+  "settings": {
+    "botSettings": {
+      "enableBots": true
+    },
+    "liveAgentSettings": {
+      "enableLiveAgent": true
+    }
+  },
+  "features": [
+    "Chatbot"
+  ]
 }
