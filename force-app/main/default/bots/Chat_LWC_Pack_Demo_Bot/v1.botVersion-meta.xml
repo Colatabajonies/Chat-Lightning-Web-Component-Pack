@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <BotVersion xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>v1</fullName>
+    <articleAnswersGPTEnabled>false</articleAnswersGPTEnabled>
     <botDialogs>
         <botSteps>
             <botSteps>
@@ -10,7 +11,9 @@
                         <targetType>ConversationVariable</targetType>
                     </botVariableOperands>
                     <type>Unset</type>
+                    <variableOperationIdentifier>c5931158-b942-4b15-beb9-851da1047e0f</variableOperationIdentifier>
                 </botVariableOperation>
+                <stepIdentifier>ecae277b-e9e3-4142-9313-f35c2db6664a</stepIdentifier>
                 <type>VariableOperation</type>
             </botSteps>
             <botSteps>
@@ -20,21 +23,29 @@
                         <targetType>ConversationVariable</targetType>
                     </botVariableOperands>
                     <type>Unset</type>
+                    <variableOperationIdentifier>138a7d19-bef8-4fc6-9d3e-e6afdb2df4af</variableOperationIdentifier>
                 </botVariableOperation>
+                <stepIdentifier>842a7b1c-6fb8-4c58-bebd-b8e4e19bd387</stepIdentifier>
                 <type>VariableOperation</type>
             </botSteps>
+            <conditionLogicType>And</conditionLogicType>
+            <stepIdentifier>ab47c108-798f-48f7-a4f3-104bcafbb7dd</stepIdentifier>
             <type>Group</type>
         </botSteps>
         <botSteps>
             <botMessages>
                 <message>Google Map Demo...</message>
+                <messageIdentifier>7c98ee8c-1e43-4b6f-ae63-d54fe08f3697</messageIdentifier>
             </botMessages>
+            <stepIdentifier>4ef2acf1-42de-4cde-89dc-9b895ff605d6</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
             <botVariableOperation>
+                <askCollectIfSet>false</askCollectIfSet>
                 <botMessages>
                     <message>Enter a POI to search for map:</message>
+                    <messageIdentifier>6eef41c7-767d-4dd7-bdc3-f12bd395b9db</messageIdentifier>
                 </botMessages>
                 <botVariableOperands>
                     <disableAutoFill>true</disableAutoFill>
@@ -46,13 +57,17 @@
                 <optionalCollect>false</optionalCollect>
                 <quickReplyWidgetType>Buttons</quickReplyWidgetType>
                 <type>Collect</type>
+                <variableOperationIdentifier>8f526e0c-2175-4707-8b97-efb358bb8aed</variableOperationIdentifier>
             </botVariableOperation>
+            <stepIdentifier>3aca1c4d-2a75-4bc0-97d8-44226966a1b8</stepIdentifier>
             <type>VariableOperation</type>
         </botSteps>
         <botSteps>
             <botVariableOperation>
+                <askCollectIfSet>false</askCollectIfSet>
                 <botMessages>
                     <message>lwc:gmap:GMAPAPIKEY:{!mapsearch}</message>
+                    <messageIdentifier>0f50c0ae-be70-4efc-8a6d-ddd3f4a536a9</messageIdentifier>
                 </botMessages>
                 <botVariableOperands>
                     <disableAutoFill>true</disableAutoFill>
@@ -64,7 +79,9 @@
                 <optionalCollect>false</optionalCollect>
                 <quickReplyWidgetType>Buttons</quickReplyWidgetType>
                 <type>Collect</type>
+                <variableOperationIdentifier>006b6b4f-62fa-4136-a8f0-a710a6603192</variableOperationIdentifier>
             </botVariableOperation>
+            <stepIdentifier>c17f2a74-63c4-4814-b3af-b72918d8cf31</stepIdentifier>
             <type>VariableOperation</type>
         </botSteps>
         <botSteps>
@@ -96,19 +113,25 @@
                     </invocationMappings>
                 </botInvocation>
                 <type>Set</type>
+                <variableOperationIdentifier>60b1d07f-8e0b-4cbd-b624-145b4751e117</variableOperationIdentifier>
             </botVariableOperation>
+            <stepIdentifier>06f8eb6e-9e47-41b9-b4ac-d791dbe5b56f</stepIdentifier>
             <type>VariableOperation</type>
         </botSteps>
         <botSteps>
             <botMessages>
                 <message>Your current location has been recorded as: {!currentLocation}</message>
+                <messageIdentifier>58a1eb99-75a3-41f4-aa0a-2f80c8f863a4</messageIdentifier>
             </botMessages>
+            <stepIdentifier>4a1d251e-b8ec-46f6-8aac-86c6eb8ede50</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
+            <stepIdentifier>c028775c-5a0e-403e-beda-9566b8a156d2</stepIdentifier>
             <type>Wait</type>
         </botSteps>
         <developerName>Google_Map</developerName>
+        <isPlaceholderDialog>false</isPlaceholderDialog>
         <label>Google Map</label>
         <showInFooterMenu>true</showInFooterMenu>
     </botDialogs>
@@ -121,22 +144,30 @@
                         <targetType>ConversationVariable</targetType>
                     </botVariableOperands>
                     <type>Unset</type>
+                    <variableOperationIdentifier>5cbae314-fa4b-4b0f-a363-d0f337b14f4f</variableOperationIdentifier>
                 </botVariableOperation>
+                <stepIdentifier>d6586bf1-e4db-4793-92da-20dd39c38d1f</stepIdentifier>
                 <type>VariableOperation</type>
             </botSteps>
+            <conditionLogicType>And</conditionLogicType>
+            <stepIdentifier>63a7c451-fc0c-441f-9317-040811afc91f</stepIdentifier>
             <type>Group</type>
         </botSteps>
         <botSteps>
             <botMessages>
                 <message>Date Picker Demo...
 Select a Date:</message>
+                <messageIdentifier>da46984f-85bb-41df-a4e7-8e274f63ce39</messageIdentifier>
             </botMessages>
+            <stepIdentifier>c3c0e938-97e4-4b3e-bd37-b3b42ffb8873</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
             <botVariableOperation>
+                <askCollectIfSet>false</askCollectIfSet>
                 <botMessages>
                     <message>lwc:datepicker</message>
+                    <messageIdentifier>f7ae7a0a-9d83-4612-95c0-05423c72d5b7</messageIdentifier>
                 </botMessages>
                 <botVariableOperands>
                     <disableAutoFill>true</disableAutoFill>
@@ -148,19 +179,25 @@ Select a Date:</message>
                 <optionalCollect>false</optionalCollect>
                 <quickReplyWidgetType>Buttons</quickReplyWidgetType>
                 <type>Collect</type>
+                <variableOperationIdentifier>91e003b2-cf5c-41e5-97c4-1143df406a4d</variableOperationIdentifier>
             </botVariableOperation>
+            <stepIdentifier>8baf1446-e3a1-4c37-8eef-bc9dec3eee6f</stepIdentifier>
             <type>VariableOperation</type>
         </botSteps>
         <botSteps>
             <botMessages>
                 <message>You picked: {!datepickerVal}</message>
+                <messageIdentifier>7c1c7cc0-307f-4e43-8a75-1ad8162b23b9</messageIdentifier>
             </botMessages>
+            <stepIdentifier>3bb6e0d1-5b3e-48ae-8067-a635fd20da6f</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
+            <stepIdentifier>18868eed-6d27-4ed0-9620-18f04b1b5e19</stepIdentifier>
             <type>Wait</type>
         </botSteps>
         <developerName>Date_Picker</developerName>
+        <isPlaceholderDialog>false</isPlaceholderDialog>
         <label>Date Picker</label>
         <showInFooterMenu>true</showInFooterMenu>
     </botDialogs>
@@ -168,7 +205,7 @@ Select a Date:</message>
         <botSteps>
             <botVariableOperation>
                 <botInvocation>
-                    <invocationActionName>CLWCP__Get_Chat_Session</invocationActionName>
+                    <invocationActionName>Get_Chat_Session</invocationActionName>
                     <invocationActionType>flow</invocationActionType>
                     <invocationMappings>
                         <parameterName>strRoutableId</parameterName>
@@ -184,13 +221,17 @@ Select a Date:</message>
                     </invocationMappings>
                 </botInvocation>
                 <type>Set</type>
+                <variableOperationIdentifier>77b42c6a-f06f-409f-9db0-1ea6ee8d03cd</variableOperationIdentifier>
             </botVariableOperation>
+            <stepIdentifier>275c6d07-48c5-424d-8368-e3b0d1e9f746</stepIdentifier>
             <type>VariableOperation</type>
         </botSteps>
         <botSteps>
             <botMessages>
                 <message>Hi, I can help you test the Chat LWC Pack</message>
+                <messageIdentifier>5b1979d8-196f-41b6-b1f7-70516c9441db</messageIdentifier>
             </botMessages>
+            <stepIdentifier>75bed653-1fd4-4f72-86e8-5f19adb215e1</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
@@ -200,9 +241,11 @@ Select a Date:</message>
                 </botNavigationLinks>
                 <type>Redirect</type>
             </botNavigation>
+            <stepIdentifier>04a21476-f29a-4666-945f-412e1d4e8917</stepIdentifier>
             <type>Navigation</type>
         </botSteps>
         <developerName>Welcome</developerName>
+        <isPlaceholderDialog>false</isPlaceholderDialog>
         <label>Welcome</label>
         <showInFooterMenu>false</showInFooterMenu>
     </botDialogs>
@@ -238,9 +281,11 @@ Select a Date:</message>
                 </botNavigationLinks>
                 <type>Redirect</type>
             </botNavigation>
+            <stepIdentifier>84fcacf7-6c73-41bd-a31c-b6675239e60a</stepIdentifier>
             <type>Navigation</type>
         </botSteps>
         <developerName>Main_Menu</developerName>
+        <isPlaceholderDialog>false</isPlaceholderDialog>
         <label>Main Menu</label>
         <mlIntent>Main_Menu</mlIntent>
         <mlIntentTrainingEnabled>false</mlIntentTrainingEnabled>
@@ -251,9 +296,11 @@ Select a Date:</message>
             <conversationSystemMessage>
                 <type>Transfer</type>
             </conversationSystemMessage>
+            <stepIdentifier>df48fc02-9e6f-4d1f-a248-134e842fa9d1</stepIdentifier>
             <type>SystemMessage</type>
         </botSteps>
         <developerName>Transfer_To_Agent</developerName>
+        <isPlaceholderDialog>false</isPlaceholderDialog>
         <label>Transfer To Agent</label>
         <showInFooterMenu>false</showInFooterMenu>
     </botDialogs>
@@ -261,27 +308,35 @@ Select a Date:</message>
         <botSteps>
             <botMessages>
                 <message>Goodbye! Click the &quot;End Chat&quot; button to end this chat</message>
+                <messageIdentifier>d024b964-44ed-4eb0-8a55-ffc2086ed080</messageIdentifier>
             </botMessages>
+            <stepIdentifier>c61ce58a-4772-4525-a350-6e14c7b7caf9</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
+            <stepIdentifier>1fa775b5-625c-4e3b-9b08-200e73925a02</stepIdentifier>
             <type>Wait</type>
         </botSteps>
         <developerName>End_Chat</developerName>
+        <isPlaceholderDialog>false</isPlaceholderDialog>
         <label>End Chat</label>
         <showInFooterMenu>false</showInFooterMenu>
     </botDialogs>
     <botDialogs>
         <botSteps>
             <botMessages>
-                <message>Sorry, I didn&#39;t understand that.</message>
+                <message>Sorry, I didn&apos;t understand that.</message>
+                <messageIdentifier>6d713832-dec1-4776-8bfb-cf95cd28de0b</messageIdentifier>
             </botMessages>
+            <stepIdentifier>a7a8be1d-1ff1-45e1-81d8-f492efbe2894</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
+            <stepIdentifier>c1ce2e01-ffc4-45e9-a56e-7a6732c7955e</stepIdentifier>
             <type>Wait</type>
         </botSteps>
         <developerName>Confused</developerName>
+        <isPlaceholderDialog>false</isPlaceholderDialog>
         <label>Confused</label>
         <showInFooterMenu>false</showInFooterMenu>
     </botDialogs>
@@ -289,13 +344,17 @@ Select a Date:</message>
         <botSteps>
             <botMessages>
                 <message>Unfortunately, there are no agents available at the moment</message>
+                <messageIdentifier>08717eb1-1820-4944-8b5f-02eaf70fe58f</messageIdentifier>
             </botMessages>
+            <stepIdentifier>8d7072a2-f1a5-4619-9a90-693255463864</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
+            <stepIdentifier>e92a5abf-0404-4ab4-ae7d-6bc2b474aff3</stepIdentifier>
             <type>Wait</type>
         </botSteps>
         <developerName>No_Agent_Available</developerName>
+        <isPlaceholderDialog>false</isPlaceholderDialog>
         <label>No Agent</label>
         <showInFooterMenu>false</showInFooterMenu>
     </botDialogs>
@@ -303,13 +362,17 @@ Select a Date:</message>
         <botSteps>
             <botMessages>
                 <message>HTML Demo...</message>
+                <messageIdentifier>244cee2a-6146-45d5-9c15-1d93779858c3</messageIdentifier>
             </botMessages>
+            <stepIdentifier>424b6f0a-e79e-4e06-8835-a37e0314527c</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
             <botMessages>
                 <message>lwc:html:&lt;div style=&quot;color:#F00;&quot;&gt;Hello World&lt;/div&gt;&lt;br /&gt;&lt;img src=&quot;https://media.giphy.com/media/sIIhZliB2McAo/200.gif&quot; alt=&quot;Cat&quot; width=&quot;150&quot; /&gt;</message>
+                <messageIdentifier>7ede0426-9d7b-4906-b61f-f4ea1e8c3a46</messageIdentifier>
             </botMessages>
+            <stepIdentifier>e2d2f53f-346a-42f4-aed9-e22fe6426db1</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
@@ -319,9 +382,11 @@ Select a Date:</message>
                 </botNavigationLinks>
                 <type>Redirect</type>
             </botNavigation>
+            <stepIdentifier>e10c6b79-8b61-4cd1-aa90-2c8352ba72db</stepIdentifier>
             <type>Navigation</type>
         </botSteps>
         <developerName>HTML</developerName>
+        <isPlaceholderDialog>false</isPlaceholderDialog>
         <label>HTML</label>
         <showInFooterMenu>false</showInFooterMenu>
     </botDialogs>
@@ -334,21 +399,29 @@ Select a Date:</message>
                         <targetType>ConversationVariable</targetType>
                     </botVariableOperands>
                     <type>Unset</type>
+                    <variableOperationIdentifier>c5b37da8-3918-4edd-98fc-35236a71492a</variableOperationIdentifier>
                 </botVariableOperation>
+                <stepIdentifier>6b4253c0-b657-4a7e-bfa3-76224bc167bf</stepIdentifier>
                 <type>VariableOperation</type>
             </botSteps>
+            <conditionLogicType>And</conditionLogicType>
+            <stepIdentifier>204d3336-4a16-4c54-b086-1cfbb66beabe</stepIdentifier>
             <type>Group</type>
         </botSteps>
         <botSteps>
             <botMessages>
                 <message>File Upload Demo...</message>
+                <messageIdentifier>1b4614c7-a240-48ac-b955-f4867503b19d</messageIdentifier>
             </botMessages>
+            <stepIdentifier>f0eced40-dfd0-40e9-842d-abeb714672fc</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
             <botVariableOperation>
+                <askCollectIfSet>false</askCollectIfSet>
                 <botMessages>
                     <message>lwc:fileupload:{!ChatSession.Id}</message>
+                    <messageIdentifier>7e3b6808-96f2-4c35-b065-9dcadc43ccbc</messageIdentifier>
                 </botMessages>
                 <botVariableOperands>
                     <disableAutoFill>true</disableAutoFill>
@@ -360,7 +433,9 @@ Select a Date:</message>
                 <optionalCollect>false</optionalCollect>
                 <quickReplyWidgetType>Buttons</quickReplyWidgetType>
                 <type>Collect</type>
+                <variableOperationIdentifier>e9c25981-4701-40ab-acb1-1b429d9f3f85</variableOperationIdentifier>
             </botVariableOperation>
+            <stepIdentifier>f5e7ede2-79d7-4057-8c1f-8a42ff9421fc</stepIdentifier>
             <type>VariableOperation</type>
         </botSteps>
         <botSteps>
@@ -392,13 +467,17 @@ Select a Date:</message>
                     </invocationMappings>
                 </botInvocation>
                 <type>Set</type>
+                <variableOperationIdentifier>afd72457-52e4-44eb-969b-0eb413fb4d3e</variableOperationIdentifier>
             </botVariableOperation>
+            <stepIdentifier>d1919601-bec8-45bd-9ad9-e4d0ec7f78c2</stepIdentifier>
             <type>VariableOperation</type>
         </botSteps>
         <botSteps>
             <botMessages>
                 <message>lwc:html:Success!&lt;br/&gt;File Uploaded and attached to Chat Transcript ID: &lt;a target=&quot;_blank&quot; href=&quot;https://lwcbundle-dev-ed.lightning.force.com/lightning/r/LiveChatTranscript/{!fileConfirm}/view&quot;&gt;{!fileConfirm}&lt;/a&gt;&lt;br/&gt;</message>
+                <messageIdentifier>2e139442-8e6e-441e-9d92-89e177cfa315</messageIdentifier>
             </botMessages>
+            <stepIdentifier>fe16a6ca-15e5-4c1b-91ac-e65a978201f5</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
@@ -408,9 +487,11 @@ Select a Date:</message>
                 </botNavigationLinks>
                 <type>Redirect</type>
             </botNavigation>
+            <stepIdentifier>a6b6fab6-e752-419b-8b0f-5338d3f4d636</stepIdentifier>
             <type>Navigation</type>
         </botSteps>
         <developerName>File_Upload</developerName>
+        <isPlaceholderDialog>false</isPlaceholderDialog>
         <label>File Upload</label>
         <showInFooterMenu>false</showInFooterMenu>
     </botDialogs>
@@ -418,7 +499,9 @@ Select a Date:</message>
         <botSteps>
             <botMessages>
                 <message>Looks like there was an error.</message>
+                <messageIdentifier>be469009-c904-416b-8771-2d6650eac788</messageIdentifier>
             </botMessages>
+            <stepIdentifier>583004d6-63e7-426e-a0a9-e6dac7621765</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
@@ -428,9 +511,11 @@ Select a Date:</message>
                 </botNavigationLinks>
                 <type>Redirect</type>
             </botNavigation>
+            <stepIdentifier>e1e6c74f-a70f-4e80-ad87-acd8302acec0</stepIdentifier>
             <type>Navigation</type>
         </botSteps>
         <developerName>Error</developerName>
+        <isPlaceholderDialog>false</isPlaceholderDialog>
         <label>Error</label>
         <showInFooterMenu>false</showInFooterMenu>
     </botDialogs>
@@ -438,7 +523,9 @@ Select a Date:</message>
         <botSteps>
             <botMessages>
                 <message>Record Tile Demo...</message>
+                <messageIdentifier>d422660c-eb19-4638-92c4-0d1d09201a80</messageIdentifier>
             </botMessages>
+            <stepIdentifier>21d11e8c-df36-4882-9210-19c00e4ffd25</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
@@ -449,15 +536,21 @@ Select a Date:</message>
                         <targetType>ConversationVariable</targetType>
                     </botVariableOperands>
                     <type>Unset</type>
+                    <variableOperationIdentifier>559ad9bf-8187-4641-96cc-4e13b6c64894</variableOperationIdentifier>
                 </botVariableOperation>
+                <stepIdentifier>56e20042-1c6f-45fb-9517-a613ee26ddda</stepIdentifier>
                 <type>VariableOperation</type>
             </botSteps>
+            <conditionLogicType>And</conditionLogicType>
+            <stepIdentifier>aa8eb53c-b02f-4462-be7b-2ff15007144c</stepIdentifier>
             <type>Group</type>
         </botSteps>
         <botSteps>
             <botVariableOperation>
+                <askCollectIfSet>false</askCollectIfSet>
+                <autoSelectIfSingleChoice>false</autoSelectIfSingleChoice>
                 <botInvocation>
-                    <invocationActionName>CLWCP__Get_Cases</invocationActionName>
+                    <invocationActionName>Get_Cases</invocationActionName>
                     <invocationActionType>flow</invocationActionType>
                     <invocationMappings>
                         <parameterName>objCases</parameterName>
@@ -466,6 +559,7 @@ Select a Date:</message>
                 </botInvocation>
                 <botMessages>
                     <message>Select an open Case to Display:</message>
+                    <messageIdentifier>a4bce74f-7b15-49c6-a449-8ec622efb062</messageIdentifier>
                 </botMessages>
                 <botVariableOperands>
                     <disableAutoFill>true</disableAutoFill>
@@ -474,6 +568,7 @@ Select a Date:</message>
                     <targetName>Case</targetName>
                     <targetType>ConversationVariable</targetType>
                 </botVariableOperands>
+                <ignoreIntentRecognition>false</ignoreIntentRecognition>
                 <invalidInputBotNavigation>
                     <botNavigationLinks>
                         <targetBotDialog>Error</targetBotDialog>
@@ -485,13 +580,17 @@ Select a Date:</message>
                 <quickReplyType>Dynamic</quickReplyType>
                 <quickReplyWidgetType>Buttons</quickReplyWidgetType>
                 <type>Collect</type>
+                <variableOperationIdentifier>2b764866-cede-420f-bc2d-349b4f0f9fa3</variableOperationIdentifier>
             </botVariableOperation>
+            <stepIdentifier>2a53a7b3-938a-4bcb-abe3-b71ffc12a59c</stepIdentifier>
             <type>VariableOperation</type>
         </botSteps>
         <botSteps>
             <botMessages>
-                <message>lwc:recordtile:Case:{!Case.Id}:Subject,CLWCP__ContactName__c,Status,Priority</message>
+                <message>lwc:recordtile:Case:{!Case.Id}:Subject,ContactName__c,Status,Priority</message>
+                <messageIdentifier>0e120c09-fd29-4480-8c7d-e28534e3331b</messageIdentifier>
             </botMessages>
+            <stepIdentifier>55189356-1c71-48f7-8b2b-4b9c819fed99</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
@@ -507,9 +606,11 @@ Select a Date:</message>
                 </botNavigationLinks>
                 <type>Redirect</type>
             </botNavigation>
+            <stepIdentifier>cc152636-82fd-4b78-a0dd-f02254678d62</stepIdentifier>
             <type>Navigation</type>
         </botSteps>
         <developerName>Record_Form</developerName>
+        <isPlaceholderDialog>false</isPlaceholderDialog>
         <label>Record Tile</label>
         <showInFooterMenu>false</showInFooterMenu>
     </botDialogs>
@@ -517,7 +618,9 @@ Select a Date:</message>
         <botSteps>
             <botMessages>
                 <message>Navigate to Record Demo...</message>
+                <messageIdentifier>5e23169c-c2d7-49eb-ae69-5a7c9b141fb2</messageIdentifier>
             </botMessages>
+            <stepIdentifier>ab0e91ae-9222-4bb5-a520-49ef069d9499</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
@@ -528,15 +631,21 @@ Select a Date:</message>
                         <targetType>ConversationVariable</targetType>
                     </botVariableOperands>
                     <type>Unset</type>
+                    <variableOperationIdentifier>2e1e31ec-9d5e-4603-a44e-21f637d2c752</variableOperationIdentifier>
                 </botVariableOperation>
+                <stepIdentifier>a2cd37c5-7b5d-45f5-bce7-d13497b7568d</stepIdentifier>
                 <type>VariableOperation</type>
             </botSteps>
+            <conditionLogicType>And</conditionLogicType>
+            <stepIdentifier>918196d9-724b-4be9-afd1-6f0724053d6e</stepIdentifier>
             <type>Group</type>
         </botSteps>
         <botSteps>
             <botVariableOperation>
+                <askCollectIfSet>false</askCollectIfSet>
+                <autoSelectIfSingleChoice>false</autoSelectIfSingleChoice>
                 <botInvocation>
-                    <invocationActionName>CLWCP__Get_Cases</invocationActionName>
+                    <invocationActionName>Get_Cases</invocationActionName>
                     <invocationActionType>flow</invocationActionType>
                     <invocationMappings>
                         <parameterName>objCases</parameterName>
@@ -545,6 +654,7 @@ Select a Date:</message>
                 </botInvocation>
                 <botMessages>
                     <message>Select an open Case to navigate to:</message>
+                    <messageIdentifier>51451b16-2c3f-4fe4-9493-1d8991b2bcd0</messageIdentifier>
                 </botMessages>
                 <botVariableOperands>
                     <disableAutoFill>true</disableAutoFill>
@@ -553,6 +663,7 @@ Select a Date:</message>
                     <targetName>Case</targetName>
                     <targetType>ConversationVariable</targetType>
                 </botVariableOperands>
+                <ignoreIntentRecognition>false</ignoreIntentRecognition>
                 <invalidInputBotNavigation>
                     <botNavigationLinks>
                         <targetBotDialog>Error</targetBotDialog>
@@ -564,13 +675,17 @@ Select a Date:</message>
                 <quickReplyType>Dynamic</quickReplyType>
                 <quickReplyWidgetType>Buttons</quickReplyWidgetType>
                 <type>Collect</type>
+                <variableOperationIdentifier>abeb8ef6-fe47-4b22-919c-24d4395753ef</variableOperationIdentifier>
             </botVariableOperation>
+            <stepIdentifier>40315339-7630-416a-9c3e-5dbda7b5c836</stepIdentifier>
             <type>VariableOperation</type>
         </botSteps>
         <botSteps>
             <botMessages>
                 <message>lwc:navigate:record:{!ChatSession.Id}:{!Case.Id}</message>
+                <messageIdentifier>28da6245-c997-45d3-8583-24cb720235d2</messageIdentifier>
             </botMessages>
+            <stepIdentifier>e608033b-ba99-481a-9f1a-f87729fa9995</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
@@ -580,9 +695,11 @@ Select a Date:</message>
                 </botNavigationLinks>
                 <type>Redirect</type>
             </botNavigation>
+            <stepIdentifier>300eba02-142d-4402-9325-a795638e5315</stepIdentifier>
             <type>Navigation</type>
         </botSteps>
         <developerName>Navigate_to_record</developerName>
+        <isPlaceholderDialog>false</isPlaceholderDialog>
         <label>Navigate to Record</label>
         <showInFooterMenu>false</showInFooterMenu>
     </botDialogs>
@@ -595,21 +712,29 @@ Select a Date:</message>
                         <targetType>ConversationVariable</targetType>
                     </botVariableOperands>
                     <type>Unset</type>
+                    <variableOperationIdentifier>040db746-bc06-4158-ad36-5a78ec0ea8c2</variableOperationIdentifier>
                 </botVariableOperation>
+                <stepIdentifier>6ec5f9ce-b5db-4e79-9321-1fb29ea9ae7f</stepIdentifier>
                 <type>VariableOperation</type>
             </botSteps>
+            <conditionLogicType>And</conditionLogicType>
+            <stepIdentifier>f96c7c1a-c013-4547-9e01-9a1e2ad36223</stepIdentifier>
             <type>Group</type>
         </botSteps>
         <botSteps>
             <botMessages>
                 <message>Carousel Demo...</message>
+                <messageIdentifier>8bf10e60-4b8d-4ee4-ba81-a406a69a69b0</messageIdentifier>
             </botMessages>
+            <stepIdentifier>bf96243f-7324-4af4-8d9f-e63197950dd2</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
             <botVariableOperation>
+                <askCollectIfSet>false</askCollectIfSet>
                 <botMessages>
                     <message>lwc:carousel:Flame;Flame Description;spark.png|Heart;Heart Description;heart.png</message>
+                    <messageIdentifier>d5709c05-5209-4333-9ef3-edc52e328425</messageIdentifier>
                 </botMessages>
                 <botVariableOperands>
                     <disableAutoFill>true</disableAutoFill>
@@ -621,7 +746,9 @@ Select a Date:</message>
                 <optionalCollect>false</optionalCollect>
                 <quickReplyWidgetType>Buttons</quickReplyWidgetType>
                 <type>Collect</type>
+                <variableOperationIdentifier>62298c4d-c3c9-4e56-9dff-afcb302e1947</variableOperationIdentifier>
             </botVariableOperation>
+            <stepIdentifier>ad478d5c-7790-4b9c-b16a-c52936fb84ba</stepIdentifier>
             <type>VariableOperation</type>
         </botSteps>
         <botSteps>
@@ -653,19 +780,25 @@ Select a Date:</message>
                     </invocationMappings>
                 </botInvocation>
                 <type>Set</type>
+                <variableOperationIdentifier>5519014f-aef3-4778-8031-612010f7b17a</variableOperationIdentifier>
             </botVariableOperation>
+            <stepIdentifier>d179e8a4-db7d-4a88-b00f-9128a0bbc8c2</stepIdentifier>
             <type>VariableOperation</type>
         </botSteps>
         <botSteps>
             <botMessages>
                 <message>You selected: {!carouselselect}</message>
+                <messageIdentifier>d4c80421-4e5f-491b-acad-ad691babe6c2</messageIdentifier>
             </botMessages>
+            <stepIdentifier>018b2016-09c5-4c26-bb1d-747fa65db3fb</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
+            <stepIdentifier>792def5a-b460-4bec-afaa-02f647cba210</stepIdentifier>
             <type>Wait</type>
         </botSteps>
         <developerName>Carousel</developerName>
+        <isPlaceholderDialog>false</isPlaceholderDialog>
         <label>Carousel</label>
         <showInFooterMenu>false</showInFooterMenu>
     </botDialogs>
@@ -673,13 +806,17 @@ Select a Date:</message>
         <botSteps>
             <botMessages>
                 <message>This would then close the case...</message>
+                <messageIdentifier>5ae3fe3e-96e2-4f4e-8006-7f0fb7a81485</messageIdentifier>
             </botMessages>
+            <stepIdentifier>83c939a4-878e-4f98-9fca-406ede505360</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
+            <stepIdentifier>56d1f25f-ce04-4a72-8519-e20e2ac8f6a3</stepIdentifier>
             <type>Wait</type>
         </botSteps>
         <developerName>Close_Case</developerName>
+        <isPlaceholderDialog>false</isPlaceholderDialog>
         <label>Close Case</label>
         <showInFooterMenu>false</showInFooterMenu>
     </botDialogs>
@@ -687,13 +824,17 @@ Select a Date:</message>
         <botSteps>
             <botMessages>
                 <message>This would then update the case...</message>
+                <messageIdentifier>87f681d1-b8d3-4511-8306-70f5c02c08c3</messageIdentifier>
             </botMessages>
+            <stepIdentifier>a4b744a8-fe23-4319-a64a-aaadfc374f89</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
+            <stepIdentifier>e3476d54-f3e2-4a3c-8ac5-3669c317896b</stepIdentifier>
             <type>Wait</type>
         </botSteps>
         <developerName>Update_Case</developerName>
+        <isPlaceholderDialog>false</isPlaceholderDialog>
         <label>Update Case</label>
         <showInFooterMenu>false</showInFooterMenu>
     </botDialogs>
@@ -706,21 +847,29 @@ Select a Date:</message>
                         <targetType>ConversationVariable</targetType>
                     </botVariableOperands>
                     <type>Unset</type>
+                    <variableOperationIdentifier>97e882aa-9588-4583-89a9-687a30720d83</variableOperationIdentifier>
                 </botVariableOperation>
+                <stepIdentifier>f7d8194e-8185-4cd9-a9c5-57960663bef6</stepIdentifier>
                 <type>VariableOperation</type>
             </botSteps>
+            <conditionLogicType>And</conditionLogicType>
+            <stepIdentifier>f868566d-7e7f-4ff3-a19f-bb525a3f47a2</stepIdentifier>
             <type>Group</type>
         </botSteps>
         <botSteps>
             <botMessages>
                 <message>Flow Demo...</message>
+                <messageIdentifier>0dc13fd1-d795-4f87-afc2-d157ef87bce3</messageIdentifier>
             </botMessages>
+            <stepIdentifier>620c2610-c354-409c-8080-23cb4cb4c7a7</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
             <botVariableOperation>
+                <askCollectIfSet>false</askCollectIfSet>
                 <botMessages>
                     <message>lwc:flow:Test_Flow_for_Chat:350</message>
+                    <messageIdentifier>687b37aa-9fbf-4b40-947a-b1cc8ab15b84</messageIdentifier>
                 </botMessages>
                 <botVariableOperands>
                     <disableAutoFill>true</disableAutoFill>
@@ -732,7 +881,9 @@ Select a Date:</message>
                 <optionalCollect>false</optionalCollect>
                 <quickReplyWidgetType>Buttons</quickReplyWidgetType>
                 <type>Collect</type>
+                <variableOperationIdentifier>8fd81c83-670b-49a4-a358-d02aea842686</variableOperationIdentifier>
             </botVariableOperation>
+            <stepIdentifier>bb04b2b4-e8a6-420e-8eb7-b8c02016b8b0</stepIdentifier>
             <type>VariableOperation</type>
         </botSteps>
         <botSteps>
@@ -764,7 +915,9 @@ Select a Date:</message>
                     </invocationMappings>
                 </botInvocation>
                 <type>Set</type>
+                <variableOperationIdentifier>e781e374-bfe2-4ec0-a066-d87083febd72</variableOperationIdentifier>
             </botVariableOperation>
+            <stepIdentifier>8681ef9f-c0a8-4b70-a1b5-bcd2e667e68c</stepIdentifier>
             <type>VariableOperation</type>
         </botSteps>
         <botSteps>
@@ -791,20 +944,26 @@ Select a Date:</message>
                     </invocationMappings>
                 </botInvocation>
                 <type>Set</type>
+                <variableOperationIdentifier>894d010e-44b4-4c35-8db5-8eb46d1361a9</variableOperationIdentifier>
             </botVariableOperation>
+            <stepIdentifier>3e110227-85e0-4839-b18e-0cbb035a0fd5</stepIdentifier>
             <type>VariableOperation</type>
         </botSteps>
         <botSteps>
             <botMessages>
                 <message>Output variables from flow:
 {!flowresponse}</message>
+                <messageIdentifier>fa6aa788-25b2-45ea-be3d-b59adc11239d</messageIdentifier>
             </botMessages>
+            <stepIdentifier>0f51407e-5ad9-4dc8-98a6-b92e8070f6ba</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
+            <stepIdentifier>a9090a30-4da4-4fa6-936c-602fdb02a600</stepIdentifier>
             <type>Wait</type>
         </botSteps>
         <developerName>Flow</developerName>
+        <isPlaceholderDialog>false</isPlaceholderDialog>
         <label>Flow</label>
         <showInFooterMenu>true</showInFooterMenu>
     </botDialogs>
@@ -812,7 +971,9 @@ Select a Date:</message>
         <botSteps>
             <botMessages>
                 <message>How are you liking this component pack?</message>
+                <messageIdentifier>00623bc5-fec2-4d24-98cd-478b7ce089e9</messageIdentifier>
             </botMessages>
+            <stepIdentifier>a8add9e8-2b71-48a8-88ee-8d876930ece3</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
@@ -823,15 +984,21 @@ Select a Date:</message>
                         <targetType>ConversationVariable</targetType>
                     </botVariableOperands>
                     <type>Unset</type>
+                    <variableOperationIdentifier>a4793b94-3a06-4832-9b25-4e704e315b02</variableOperationIdentifier>
                 </botVariableOperation>
+                <stepIdentifier>580e2f37-da39-432d-9244-c1fc34da95fb</stepIdentifier>
                 <type>VariableOperation</type>
             </botSteps>
+            <conditionLogicType>And</conditionLogicType>
+            <stepIdentifier>c96d3255-a37d-4b6b-9c70-5c519ebf84df</stepIdentifier>
             <type>Group</type>
         </botSteps>
         <botSteps>
             <botVariableOperation>
+                <askCollectIfSet>false</askCollectIfSet>
                 <botMessages>
                     <message>lwc:survey:star:Hate it:Love it</message>
+                    <messageIdentifier>786a638e-1402-4b2a-aaab-4652333e254e</messageIdentifier>
                 </botMessages>
                 <botVariableOperands>
                     <disableAutoFill>true</disableAutoFill>
@@ -843,13 +1010,17 @@ Select a Date:</message>
                 <optionalCollect>false</optionalCollect>
                 <quickReplyWidgetType>Buttons</quickReplyWidgetType>
                 <type>Collect</type>
+                <variableOperationIdentifier>018fe21d-f375-4570-a8cd-7d9909f8263d</variableOperationIdentifier>
             </botVariableOperation>
+            <stepIdentifier>4e214758-877c-4a8f-80ea-e14c1fa97edd</stepIdentifier>
             <type>VariableOperation</type>
         </botSteps>
         <botSteps>
             <botMessages>
                 <message>You gave us {!starnumber} stars! Thanks!</message>
+                <messageIdentifier>6869f2c8-ca00-485e-891a-7bb4876097d8</messageIdentifier>
             </botMessages>
+            <stepIdentifier>6052b26d-afe1-4667-b01b-08edf8387677</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
@@ -860,21 +1031,29 @@ Select a Date:</message>
                         <targetType>ConversationVariable</targetType>
                     </botVariableOperands>
                     <type>Unset</type>
+                    <variableOperationIdentifier>3f81aa69-66b8-4577-868a-52eb7d262a94</variableOperationIdentifier>
                 </botVariableOperation>
+                <stepIdentifier>bbc38bd4-b5e5-4aa8-be51-170b85785b1d</stepIdentifier>
                 <type>VariableOperation</type>
             </botSteps>
+            <conditionLogicType>And</conditionLogicType>
+            <stepIdentifier>6f16faff-19d6-42cb-bf1f-d83b305b66ab</stepIdentifier>
             <type>Group</type>
         </botSteps>
         <botSteps>
             <botMessages>
                 <message>How likely are you to refer us to a friend or colleague?</message>
+                <messageIdentifier>6c0c879a-f013-4bbb-a023-39439c7d1ac2</messageIdentifier>
             </botMessages>
+            <stepIdentifier>3189bfb9-d95d-4968-a5dd-b9b314f0979b</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
             <botVariableOperation>
+                <askCollectIfSet>false</askCollectIfSet>
                 <botMessages>
                     <message>lwc:survey:nps</message>
+                    <messageIdentifier>6473e552-e415-4045-b4e5-fc1bf366fd80</messageIdentifier>
                 </botMessages>
                 <botVariableOperands>
                     <disableAutoFill>true</disableAutoFill>
@@ -886,13 +1065,17 @@ Select a Date:</message>
                 <optionalCollect>false</optionalCollect>
                 <quickReplyWidgetType>Buttons</quickReplyWidgetType>
                 <type>Collect</type>
+                <variableOperationIdentifier>b7bb0d64-75cc-4615-80fd-5bbae17847ad</variableOperationIdentifier>
             </botVariableOperation>
+            <stepIdentifier>3a041a69-817f-4c6d-84b6-25992c56dee5</stepIdentifier>
             <type>VariableOperation</type>
         </botSteps>
         <botSteps>
             <botMessages>
                 <message>You gave us a NPS rating of {!starnumber}! Thanks!</message>
+                <messageIdentifier>a21e6cdd-c6de-451c-938d-5e5669d09c99</messageIdentifier>
             </botMessages>
+            <stepIdentifier>546f5def-ef2a-4c65-b47e-94a24c221161</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
@@ -903,21 +1086,29 @@ Select a Date:</message>
                         <targetType>ConversationVariable</targetType>
                     </botVariableOperands>
                     <type>Unset</type>
+                    <variableOperationIdentifier>e227834d-77cc-44f0-8f68-2c4ccb51d097</variableOperationIdentifier>
                 </botVariableOperation>
+                <stepIdentifier>9334f309-37b3-4228-babd-ebb87bc824e1</stepIdentifier>
                 <type>VariableOperation</type>
             </botSteps>
+            <conditionLogicType>And</conditionLogicType>
+            <stepIdentifier>cb70efaf-2e80-483d-ad37-c8c06291af7e</stepIdentifier>
             <type>Group</type>
         </botSteps>
         <botSteps>
             <botMessages>
-                <message>Select all the things you&#39;re interested in:</message>
+                <message>Select all the things you&apos;re interested in:</message>
+                <messageIdentifier>49d1e113-4d49-4cad-a681-f4b7b5d639ed</messageIdentifier>
             </botMessages>
+            <stepIdentifier>31c30885-fdb5-4c96-996b-5a6ea8d0f4b6</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
             <botVariableOperation>
+                <askCollectIfSet>false</askCollectIfSet>
                 <botMessages>
                     <message>lwc:survey:checkbox:Sales Cloud;Service Cloud;Marketing Cloud; IoT;Quip;Heroku;Tableau</message>
+                    <messageIdentifier>f6a1ded5-de02-4374-ae8b-d7ee950fa6ba</messageIdentifier>
                 </botMessages>
                 <botVariableOperands>
                     <disableAutoFill>true</disableAutoFill>
@@ -929,7 +1120,9 @@ Select a Date:</message>
                 <optionalCollect>false</optionalCollect>
                 <quickReplyWidgetType>Buttons</quickReplyWidgetType>
                 <type>Collect</type>
+                <variableOperationIdentifier>ed9f37be-bfcb-4fd5-96e2-db935996a944</variableOperationIdentifier>
             </botVariableOperation>
+            <stepIdentifier>6655f2b2-f95c-4852-922e-53cf739d312f</stepIdentifier>
             <type>VariableOperation</type>
         </botSteps>
         <botSteps>
@@ -961,22 +1154,29 @@ Select a Date:</message>
                     </invocationMappings>
                 </botInvocation>
                 <type>Set</type>
+                <variableOperationIdentifier>ac80e1de-5cce-4d15-9eaa-85c53de80100</variableOperationIdentifier>
             </botVariableOperation>
+            <stepIdentifier>db7c43b4-2469-40bd-8a00-4b705c79f8d9</stepIdentifier>
             <type>VariableOperation</type>
         </botSteps>
         <botSteps>
             <botMessages>
                 <message>You selected: {!surveytext}</message>
+                <messageIdentifier>5f02fa55-2ed0-4d05-abae-b4af842d85bd</messageIdentifier>
             </botMessages>
+            <stepIdentifier>6d79f948-ad8f-4af0-b225-561e675194f2</stepIdentifier>
             <type>Message</type>
         </botSteps>
         <botSteps>
+            <stepIdentifier>d1a3e739-b326-489a-9704-3c907d8a35ec</stepIdentifier>
             <type>Wait</type>
         </botSteps>
         <developerName>Survey</developerName>
+        <isPlaceholderDialog>false</isPlaceholderDialog>
         <label>Survey</label>
         <showInFooterMenu>true</showInFooterMenu>
     </botDialogs>
+    <citationsEnabled>false</citationsEnabled>
     <conversationSystemDialogs>
         <dialog>No_Agent_Available</dialog>
         <type>TransferFailed</type>
@@ -984,53 +1184,76 @@ Select a Date:</message>
     <conversationVariables>
         <dataType>Text</dataType>
         <developerName>carouselselect</developerName>
+        <includeInPrompt>false</includeInPrompt>
         <label>carouselselect</label>
     </conversationVariables>
     <conversationVariables>
         <dataType>Object</dataType>
         <developerName>Case</developerName>
+        <includeInPrompt>false</includeInPrompt>
         <label>Case</label>
     </conversationVariables>
     <conversationVariables>
         <dataType>Object</dataType>
         <developerName>ChatSession</developerName>
+        <includeInPrompt>false</includeInPrompt>
         <label>ChatSession</label>
     </conversationVariables>
     <conversationVariables>
         <dataType>Text</dataType>
         <developerName>currentLocation</developerName>
+        <includeInPrompt>false</includeInPrompt>
         <label>currentLocation</label>
     </conversationVariables>
     <conversationVariables>
         <dataType>Date</dataType>
         <developerName>datepickerVal</developerName>
+        <includeInPrompt>false</includeInPrompt>
         <label>datepickerVal</label>
     </conversationVariables>
     <conversationVariables>
         <dataType>Text</dataType>
         <developerName>fileConfirm</developerName>
+        <includeInPrompt>false</includeInPrompt>
         <label>fileConfirm</label>
     </conversationVariables>
     <conversationVariables>
         <dataType>Text</dataType>
         <developerName>flowresponse</developerName>
+        <includeInPrompt>false</includeInPrompt>
         <label>flowresponse</label>
     </conversationVariables>
     <conversationVariables>
         <dataType>Text</dataType>
         <developerName>mapsearch</developerName>
+        <includeInPrompt>false</includeInPrompt>
         <label>mapsearch</label>
     </conversationVariables>
     <conversationVariables>
         <dataType>Number</dataType>
         <developerName>starnumber</developerName>
+        <includeInPrompt>false</includeInPrompt>
         <label>starnumber</label>
     </conversationVariables>
     <conversationVariables>
         <dataType>Text</dataType>
         <developerName>surveytext</developerName>
+        <includeInPrompt>false</includeInPrompt>
         <label>surveytext</label>
     </conversationVariables>
     <entryDialog>Welcome</entryDialog>
+    <intentDisambiguationEnabled>false</intentDisambiguationEnabled>
+    <intentV3Enabled>false</intentV3Enabled>
+    <knowledgeActionEnabled>false</knowledgeActionEnabled>
+    <knowledgeFallbackEnabled>false</knowledgeFallbackEnabled>
     <mainMenuDialog>Main_Menu</mainMenuDialog>
+    <nlpProviders>
+        <language>en_US</language>
+        <nlpProviderType>EinsteinAi</nlpProviderType>
+    </nlpProviders>
+    <smallTalkEnabled>false</smallTalkEnabled>
+    <stopRecPrompts>false</stopRecPrompts>
+    <stopWelcomePrompts>false</stopWelcomePrompts>
+    <surfacesEnabled>false</surfacesEnabled>
+    <toneType>Casual</toneType>
 </BotVersion>

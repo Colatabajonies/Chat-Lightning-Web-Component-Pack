@@ -14,6 +14,7 @@
         </mlIntents>
         <name>Chat_LWC_Pack_Demo_Bot</name>
     </botMlDomain>
+    <botSource>None</botSource>
     <contextVariables>
         <contextVariableMappings>
             <SObjectType>LiveChatTranscript</SObjectType>
@@ -22,6 +23,7 @@
         </contextVariableMappings>
         <dataType>Text</dataType>
         <developerName>ChatKey</developerName>
+        <includeInPrompt>false</includeInPrompt>
         <label>Chat Key</label>
     </contextVariables>
     <contextVariables>
@@ -32,6 +34,7 @@
         </contextVariableMappings>
         <dataType>Id</dataType>
         <developerName>ContactId</developerName>
+        <includeInPrompt>false</includeInPrompt>
         <label>Contact Id</label>
     </contextVariables>
     <contextVariables>
@@ -42,6 +45,7 @@
         </contextVariableMappings>
         <dataType>Id</dataType>
         <developerName>EndUserId</developerName>
+        <includeInPrompt>false</includeInPrompt>
         <label>End User Id</label>
     </contextVariables>
     <contextVariables>
@@ -52,8 +56,12 @@
         </contextVariableMappings>
         <dataType>Id</dataType>
         <developerName>RoutableId</developerName>
+        <includeInPrompt>false</includeInPrompt>
         <label>Routable Id</label>
     </contextVariables>
     <label>Chat LWC Pack - Demo Bot</label>
     <logPrivateConversationData>false</logPrivateConversationData>
+    <richContentEnabled>false</richContentEnabled>
+    <sessionTimeout>0</sessionTimeout>
+    <type>Bot</type>
 </Bot>
